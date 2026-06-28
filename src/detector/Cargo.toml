@@ -1,0 +1,12 @@
+[package]
+name = "detector"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "monitor"
+path = "monitor.rs"
+
+[dependencies]
+nix = { version = "0.29", features = ["dir", "fs"] }
+anyhow = "1"
